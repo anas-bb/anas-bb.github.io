@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anas Baazzy Benbya · Desarrollador junior</title>
+<meta name="description" content="Portfolio de Anas Baazzy Benbya, estudiante de DAW en Reus. Python, Java, SQL y desarrollo web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{paper:'#F6F6F2',ink:'#1B1F24',mute:'#59626D',line:'#D8DAD4',acc:'#4A4FCF'},fontFamily:{serif:['"Instrument Serif"','Georgia','serif'],sans:['Figtree','system-ui','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+html[lang=es] .en{display:none!important}
+html[lang=en] .es{display:none!important}
+a.u{text-decoration:underline;text-decoration-color:#4A4FCF55;text-underline-offset:4px;transition:text-decoration-color .15s}
+a.u:hover{text-decoration-color:#4A4FCF}
+a:focus-visible,button:focus-visible{outline:2px solid #4A4FCF;outline-offset:3px;border-radius:2px}
+.nav a{display:block;padding:.2rem 0;color:#59626D;transition:color .15s}
+.nav a:hover{color:#1B1F24}
+.chip{border:1px solid #D8DAD4;border-radius:999px;padding:.1rem .65rem;font-size:.8rem;color:#59626D;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased leading-relaxed">
+
+<div class="max-w-6xl mx-auto px-6 sm:px-10 lg:flex lg:gap-24">
+
+<!-- Identidad -->
+<header class="lg:w-72 lg:shrink-0 lg:sticky lg:top-0 lg:h-screen py-12 lg:py-20 flex flex-col">
+  <h1 class="font-serif text-5xl lg:text-6xl leading-[1.02]">Anas Baazzy<br>Benbya</h1>
+  <p class="mt-4 text-lg">
+    <span class="es">Desarrollador junior en formación</span>
+    <span class="en">Junior developer in training</span>
+  </p>
+  <p class="mt-2 text-mute text-[0.95rem]">
+    <span class="es">Si lo necesito, lo construyo.</span>
+    <span class="en">If I need it, I build it.</span>
+  </p>
+
+  <nav class="nav mt-10 text-[0.95rem] hidden lg:block" aria-label="Secciones">
+    <a href="#sobre-mi"><span class="es">Sobre mí</span><span class="en">About</span></a>
+    <a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+    <a href="#habilidades"><span class="es">Habilidades</span><span class="en">Skills</span></a>
+    <a href="#formacion"><span class="es">Formación</span><span class="en">Education</span></a>
+    <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+  </nav>
+
+  <div class="mt-8 lg:mt-auto flex flex-wrap lg:flex-col gap-x-6 gap-y-1 text-[0.95rem]">
+    <a class="u" href="https://github.com/anas-bb">GitHub</a>
+    <a class="u" href="https://www.linkedin.com/in/anasbb">LinkedIn</a>
+    <a class="u" href="mailto:anas.baazzy@proton.me">anas.baazzy@proton.me</a>
+    <a class="u" href="CV_Anas_Baazzy_EN.pdf" download><span class="es">Descargar CV</span><span class="en">Download CV</span></a>
+  </div>
+
+  <div class="mt-6 flex gap-1 text-sm" role="group" aria-label="Idioma / Language">
+    <button id="b-es" class="px-3 py-1 border border-line rounded-l-md" type="button">ES</button>
+    <button id="b-en" class="px-3 py-1 border border-line rounded-r-md" type="button">EN</button>
+  </div>
+</header>
+
+<!-- Contenido -->
+<main class="flex-1 min-w-0 pb-24 lg:py-20 space-y-20 lg:space-y-28">
+
+<section id="sobre-mi" class="scroll-mt-12">
+  <div class="es max-w-xl space-y-4 text-[1.05rem]">
+    <p class="font-serif text-3xl leading-snug">Programo para resolver problemas que tengo yo mismo.</p>
+    <p>Estudio Desarrollo de Aplicaciones Web (DAW) en el Institut Baix Camp, en Reus. Mis proyectos nacen de cosas concretas: llevar el control de mis horas de estudio o decidir qué repasar mañana.</p>
+    <p>También dibujo y hago diseño gráfico, así que cuido cómo se ve y cómo se usa lo que construyo.</p>
+    <p class="text-mute">Busco mi primer puesto como desarrollador junior, a jornada parcial o completa. Disponible hasta las 15 h entre semana y abierto a trabajo remoto.</p>
+  </div>
+  <div class="en max-w-xl space-y-4 text-[1.05rem]">
+    <p class="font-serif text-3xl leading-snug">I code to solve problems I actually have.</p>
+    <p>I'm studying Web Application Development (DAW) at Institut Baix Camp in Reus. My projects start from concrete needs: tracking my study hours or deciding what to review tomorrow.</p>
+    <p>I also draw and do graphic design, so I care about how what I build looks and feels to use.</p>
+    <p class="text-mute">I'm looking for my first junior developer role, part-time or full-time. Available until 3 pm on weekdays and open to remote work.</p>
+  </div>
+</section>
+
+<section id="proyectos" class="scroll-mt-12">
+  <h2 class="font-serif text-3xl pb-4 border-b border-ink"><span class="es">Proyectos</span><span class="en">Projects</span></h2>
+
+  <article class="grid sm:grid-cols-[13rem_1fr] gap-x-10 gap-y-3 py-8 border-b border-line">
+    <div>
+      <h3 class="font-semibold">StudyBridge</h3>
+      <div class="mt-3 flex flex-wrap gap-1.5"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">pandas</span><span class="chip">pytest</span></div>
+    </div>
+    <div class="max-w-xl">
+      <p class="es">Aplicación web personal para registrar sesiones de estudio, con filtros por asignatura, resúmenes, gráficos y exportación a CSV. La validación está separada de la interfaz y cubierta con 10 tests en pytest (duración de 1 a 720 minutos, notas de hasta 500 caracteres).</p>
+      <p class="en">A personal web app to log study sessions, with subject filters, summaries, charts and CSV export. Validation is separate from the interface and covered by 10 pytest tests (duration 1–720 minutes, notes up to 500 characters).</p>
+      <p class="mt-3 text-[0.95rem]"><a class="u" href="https://github.com/anas-bb/studybridge-tracker"><span class="es">Ver código</span><span class="en">View code</span></a></p>
+    </div>
+  </article>
+
+  <article class="grid sm:grid-cols-[13rem_1fr] gap-x-10 gap-y-3 py-8 border-b border-line">
+    <div>
+      <h3 class="font-semibold">Flashcards CLI</h3>
+      <div class="mt-3 flex flex-wrap gap-1.5"><span class="chip">Python</span><span class="chip">JSON</span></div>
+    </div>
+    <div class="max-w-xl">
+      <p class="es">Aplicación de línea de comandos para crear tarjetas, repasar las que toca y guardar el progreso en JSON. Cada tarjeta tiene una puntuación que decide cuándo vuelve a aparecer; las falladas se repiten al día siguiente.</p>
+      <p class="en">A command-line app to create flashcards, review the ones that are due and save progress in JSON. Each card has a score that decides when it comes back; failed cards repeat the next day.</p>
+      <p class="mt-3 text-[0.95rem]"><a class="u" href="https://github.com/anas-bb/flashcards-cli"><span class="es">Ver código</span><span class="en">View code</span></a></p>
+    </div>
+  </article>
+
+  <article class="grid sm:grid-cols-[13rem_1fr] gap-x-10 gap-y-3 py-8 border-b border-line">
+    <div>
+      <h3 class="font-semibold"><span class="es">Elementos químicos inusuales</span><span class="en">Unusual Chemical Elements</span></h3>
+      <div class="mt-3 flex flex-wrap gap-1.5"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+    </div>
+    <div class="max-w-xl">
+      <p class="es">Proyecto de investigación de Batxillerat. Web interactiva con 12 elementos poco conocidos, filtros por categoría y fichas de detalle.</p>
+      <p class="en">Batxillerat research project. An interactive web page with 12 lesser-known elements, category filters and detail cards.</p>
+      <p class="mt-3 text-[0.95rem] flex gap-6"><a class="u" href="https://anas-bb.github.io/Anas-TDR-24-26">Demo</a><a class="u" href="https://github.com/anas-bb/Anas-TDR-24-26"><span class="es">Código</span><span class="en">Code</span></a></p>
+    </div>
+  </article>
+
+  <article class="grid sm:grid-cols-[13rem_1fr] gap-x-10 gap-y-3 py-8 border-b border-line">
+    <div>
+      <h3 class="font-semibold">Acepta el Reto</h3>
+      <div class="mt-3 flex flex-wrap gap-1.5"><span class="chip">Java</span></div>
+    </div>
+    <div class="max-w-xl">
+      <p class="es">Práctica continua de algoritmos: problemas del juez online Acepta el Reto resueltos en Java, con el código publicado en GitHub.</p>
+      <p class="en">Ongoing algorithm practice: problems from the Acepta el Reto online judge solved in Java, with the code published on GitHub.</p>
+      <p class="mt-3 text-[0.95rem]"><a class="u" href="https://github.com/anas-bb/aceptaelreto-java"><span class="es">Ver código</span><span class="en">View code</span></a></p>
+    </div>
+  </article>
+</section>
+
+<section id="habilidades" class="scroll-mt-12">
+  <h2 class="font-serif text-3xl pb-4 border-b border-ink"><span class="es">Habilidades</span><span class="en">Skills</span></h2>
+  <dl class="text-[0.98rem]">
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold">Python</dt><dd>Streamlit, pandas, pytest</dd></div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold">Java</dt><dd><span class="es">Algoritmos y problemas de juez online</span><span class="en">Algorithms and online-judge problems</span></dd></div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold"><span class="es">Desarrollo web</span><span class="en">Web development</span></dt><dd>HTML, CSS, JavaScript (<span class="es">básico</span><span class="en">basic</span>), PHP</dd></div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold"><span class="es">Bases de datos</span><span class="en">Databases</span></dt><dd>SQL, SQLite, MySQL / MariaDB</dd></div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold"><span class="es">Herramientas</span><span class="en">Tools</span></dt><dd>Git, GitHub, Linux, VS Code, Eclipse</dd></div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-4 border-b border-line"><dt class="font-semibold"><span class="es">Diseño</span><span class="en">Design</span></dt><dd>Adobe Photoshop, Adobe Illustrator (<span class="es">básico</span><span class="en">basic</span>)</dd></div>
+  </dl>
+</section>
+
+<section id="formacion" class="scroll-mt-12">
+  <h2 class="font-serif text-3xl pb-4 border-b border-ink"><span class="es">Formación</span><span class="en">Education</span></h2>
+  <div class="text-[0.98rem]">
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-5 border-b border-line">
+      <p class="text-mute">2026 – 2028</p>
+      <div><p class="font-semibold"><span class="es">CFGS Desarrollo de Aplicaciones Web (DAW)</span><span class="en">Higher Vocational Training: Web Application Development (DAW)</span></p><p class="text-mute">Institut Baix Camp, Reus</p></div>
+    </div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-5 border-b border-line">
+      <p class="text-mute">09/2026</p>
+      <div><p class="font-semibold"><span class="es">Certificación Python Developer</span><span class="en">Python Developer Certification</span></p><p class="text-mute">freeCodeCamp · <span class="es">unas 300 horas</span><span class="en">about 300 hours</span> · <a class="u" href="https://www.freecodecamp.org/certification/anasbb/python-v9"><span class="es">Ver credencial</span><span class="en">View credential</span></a></p></div>
+    </div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-5 border-b border-line">
+      <p class="text-mute">2024 – 2026</p>
+      <div><p class="font-semibold">Batxillerat</p><p class="text-mute">Institut Roseta Mauri</p></div>
+    </div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-5 border-b border-line">
+      <p class="text-mute"><span class="es">Idiomas</span><span class="en">Languages</span></p>
+      <p><span class="es">Catalán, castellano y darija (nativos) · Inglés B1 certificado por la EOI</span><span class="en">Catalan, Spanish and Moroccan Arabic / Darija (native) · English B1, certified by the EOI</span></p>
+    </div>
+    <div class="grid sm:grid-cols-[13rem_1fr] gap-x-10 py-5 border-b border-line">
+      <p class="text-mute"><span class="es">Voluntariado</span><span class="en">Volunteering</span></p>
+      <p><span class="es">Recogida de alimentos donados en supermercados · Banc dels Aliments Comarques de Tarragona (05/2024)</span><span class="en">Collecting food donated by supermarket shoppers · Banc dels Aliments Comarques de Tarragona (05/2024)</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="scroll-mt-12">
+  <h2 class="font-serif text-3xl pb-4 border-b border-ink"><span class="es">Contacto</span><span class="en">Contact</span></h2>
+  <p class="mt-6 max-w-xl text-[1.05rem]">
+    <span class="es">Si tienes una oferta de primer empleo junior o quieres ver el código con más detalle, escríbeme.</span>
+    <span class="en">If you have a first junior opening or want to look at the code in more detail, get in touch.</span>
+  </p>
+  <p class="mt-4 font-serif text-3xl"><a class="u" href="mailto:anas.baazzy@proton.me">anas.baazzy@proton.me</a></p>
+  <p class="mt-3 text-mute text-[0.95rem]">Reus, Catalunya · <span class="es">Remoto posible</span><span class="en">Remote possible</span></p>
+</section>
+
+</main>
+</div>
+
+<script>
+(function(){
+  var h=document.documentElement,be=document.getElementById('b-es'),bn=document.getElementById('b-en');
+  function set(l){
+    h.lang=l;
+    be.setAttribute('aria-pressed',l==='es');bn.setAttribute('aria-pressed',l==='en');
+    be.style.background=l==='es'?'#1B1F24':'transparent';be.style.color=l==='es'?'#F6F6F2':'#1B1F24';
+    bn.style.background=l==='en'?'#1B1F24':'transparent';bn.style.color=l==='en'?'#F6F6F2':'#1B1F24';
+    document.title=l==='es'?'Anas Baazzy Benbya · Desarrollador junior':'Anas Baazzy Benbya · Junior developer';
+  }
+  be.onclick=function(){set('es')};bn.onclick=function(){set('en')};
+  set((navigator.language||'es').toLowerCase().indexOf('en')===0?'en':'es');
+})();
+</script>
+</body>
+</html>
