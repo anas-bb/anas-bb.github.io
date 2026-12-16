@@ -1,0 +1,6 @@
+/CVs/Institut/
+/CVs/Originales/
+/CVs/*.docx
+
+/Banners/*
+!/Banners/linkedin-ola.png
