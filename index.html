@@ -15,6 +15,8 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="portfolio.css" />
+    <link rel="stylesheet" href="demos.css" />
+    <script defer src="demos.js"></script>
   </head>
   <body id="inicio">
     <header class="wrap">
@@ -115,6 +117,7 @@
             in JSON.
           </p>
           <div class="links">
+            <a class="demo-link" href="#flashcards"><span class="es">Repasar tarjetas</span><span class="en">Review cards</span></a>
             <a href="https://github.com/anas-bb/flashcards-cli"
               ><span class="es">Ver código</span
               ><span class="en">View code</span></a
@@ -163,6 +166,7 @@
             online judge to check how each program handles different test cases.
           </p>
           <div class="links">
+            <a class="demo-link" href="#acepta-el-reto"><span class="es">Probar el 3×2</span><span class="en">Try the 3-for-2</span></a>
             <a href="https://github.com/anas-bb/aceptaelreto-java"
               ><span class="es">Ver código</span
               ><span class="en">View code</span></a
@@ -360,6 +364,41 @@
           <a href="https://www.linkedin.com/in/anasbb">LinkedIn ↗</a>
         </div>
       </section>
+    </main>
+    <main id="demo" class="wrap" hidden>
+      <a href="#proyectos" class="back">← <span class="es">Ver proyectos</span><span class="en">All projects</span></a>
+      <div class="stage">
+        <div>
+          <p class="label" id="project-name"></p>
+          <h1 id="demo-heading" tabindex="-1"></h1>
+          <p id="instructions"></p>
+        </div>
+
+        <div id="flash" hidden>
+          <div class="study-card">
+            <div class="label"><span id="category"></span><span id="progress"></span></div>
+            <div id="question"></div>
+            <div id="answer" aria-live="polite"></div>
+            <img src="paisaje.svg" alt="" width="640" height="230" />
+          </div>
+          <div id="review" aria-live="polite"></div>
+          <div id="actions"></div>
+        </div>
+
+        <div id="shop" hidden>
+          <div class="books"></div>
+          <div class="receipt" aria-live="polite" aria-atomic="true">
+            <div><span class="es">Sin oferta</span><span class="en">Subtotal</span><strong id="subtotal"></strong></div>
+            <div><span class="es">Ahorras</span><span class="en">You save</span><strong id="saving"></strong></div>
+            <div><span class="es">Pagas</span><span class="en">You pay</span><strong id="total"></strong></div>
+          </div>
+          <button id="reset"><span class="es">↺ Restablecer precios</span><span class="en">↺ Reset prices</span></button>
+        </div>
+      </div>
+      <div class="demo-foot">
+        <span id="adaptation"></span>
+        <a id="source"></a>
+      </div>
     </main>
 
     <script>

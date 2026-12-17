@@ -1,0 +1,131 @@
+article .demo-link, #project-name, .back, #answer, .receipt div:nth-child(2) {
+  color: var(--red);
+}
+article .demo-link::after { content: " →"; }
+.back { display: inline-block; margin-top: 24px; text-decoration: none; }
+.stage {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  gap: 7%;
+  padding: clamp(32px, 7vh, 90px) 0;
+}
+#demo h1 {
+  font-size: clamp(64px, 7.5vw, 108px);
+  outline: none;
+  text-wrap: balance;
+}
+#demo h1::after { content: "."; color: var(--red); }
+#instructions { font-size: 19px; max-width: 39ch; }
+.demo-foot, .receipt, .study-card .label, .price, #actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.demo-foot {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 32px;
+  color: #665747;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+#shop, #flash { text-align: center; min-width: 0; }
+.study-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffaf0;
+  box-shadow: 0 5px #f4eddd, 0 6px var(--line), 0 11px #fffaf0, 0 12px var(--line), 0 22px 32px #472e1212;
+  padding: 20px 5% 0;
+}
+.study-card img {
+  display: block;
+  width: 112%;
+  margin: -1% -6% 0;
+  height: auto;
+  position: relative;
+  z-index: -1;
+}
+.study-card .label { color: #715746; }
+#question, #answer { font: 40px/1.05 var(--serif); text-wrap: balance; }
+#question { margin: 24px auto 8px; font-size: clamp(28px, 3.3vw, 50px); }
+#answer { font-size: 32px; min-height: 1.1em; font-style: italic; }
+#review { margin: 36px 0 12px; }
+#actions { justify-content: center; gap: 12px; }
+#actions button { min-width: 112px; font-weight: 600; }
+.secondary { border-radius: 30px; border: 1px solid var(--line); }
+.books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4%; }
+.cover {
+  margin: 0 auto;
+  width: 90%;
+  aspect-ratio: 2/3;
+  position: relative;
+  padding-top: 12%;
+  font: clamp(34px, 4vw, 60px)/1 var(--serif);
+  color: #fff7df;
+  border-radius: 3px 6px 6px 3px;
+  background: #f2dfb6 url(paisaje.svg) 54% bottom / auto 60% no-repeat;
+  box-shadow: inset 3px 0 5px #140b0026, 3px 7px 10px #38292126;
+}
+.book:first-child .cover { color: #372b20; }
+.cover::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 5%;
+  width: 2px;
+  background: #130b0226;
+  box-shadow: 1px 0 #ffffff30;
+}
+.book:nth-child(2) .cover {
+  background: radial-gradient(circle at 62% 55%, #233d40 16%, transparent 16.4%),
+    radial-gradient(circle at 54% 60%, #f5deaa 19%, transparent 19.4%),
+    repeating-radial-gradient(circle at 54% 60%, transparent 0 8px, #f8dfac38 9px, transparent 10px) center bottom / 100% 67% no-repeat #233d40;
+}
+.book:last-child .cover {
+  background: repeating-radial-gradient(ellipse at 0% 100%, transparent 0 6px, #ffe2ac 7px 8px, transparent 9px 13px) left bottom / 100% 55% no-repeat #b73e25;
+}
+.free {
+  position: absolute;
+  top: -12px;
+  right: -9px;
+  font: 600 14px/1 Figtree, sans-serif;
+  background: var(--ink);
+  color: white;
+  padding: 8px 14px;
+  transform: rotate(7deg);
+  border-radius: 20px;
+}
+.price { margin: 20px auto; max-width: 165px; font-weight: 600; }
+.price button {
+  font: 22px/1 Arial, sans-serif;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+}
+.price button:hover { background: white; }
+.price button:disabled { opacity: .4; }
+.receipt { border-block: 1px solid var(--line); padding: 14px 0; }
+.receipt div { flex: 1; font-size: 15px; }
+.receipt strong { display: block; font: 42px/1.15 var(--serif); }
+#reset { margin-top: 6px; text-decoration: underline; font-size: 14px; }
+@media (max-width: 850px) {
+  .stage { display: block; max-width: 550px; margin: auto; padding: 22px 0; }
+  #demo h1 { font-size: clamp(38px, 9.5vw, 58px); margin: 8px 0 14px; }
+  #instructions { font-size: 16px; max-width: none; margin-bottom: 24px; }
+  .back { margin-top: 14px; font-size: 14px; }
+  body:has(#demo:not([hidden])) nav { display: none; }
+  .study-card { padding-top: 12px; }
+  #question { margin: 16px auto 5px; }
+  #answer { font-size: 25px; }
+  .books { gap: 2%; padding-top: 8px; }
+  .price { margin: 14px auto; font-size: 14px; }
+  .price button { width: clamp(28px, 9vw, 42px); height: 40px; border-radius: 18px; }
+  .free { font-size: 12px; padding: 6px 9px; right: -4px; }
+  .receipt strong { font-size: 34px; }
+  .receipt div { font-size: 13px; }
+}
