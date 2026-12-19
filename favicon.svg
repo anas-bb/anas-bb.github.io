@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>ABB</title>
+  <rect width="64" height="64" rx="14" fill="#bd4026"/>
+  <g fill="#faf5eb" fill-rule="evenodd">
+    <path d="M3 47 10 17h7l7 30h-6l-1-6h-7l-1 6Zm8-11h5l-2.5-13Z"/>
+    <path id="b" d="M25 17h8c9 0 10 11 5 14 6 3 5 16-5 16h-8Zm5 5v7h2c5 0 5-7 0-7Zm0 12v8h2c6 0 6-8 0-8Z"/>
+    <use href="#b" x="19"/>
+  </g>
+</svg>

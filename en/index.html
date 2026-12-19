@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anas Baazzy Benbya · Junior developer</title>
+    <meta
+      name="description"
+      content="I’m Anas Baazzy Benbya, a web development student in Reus. Try my Python and Java projects and explore the source code on GitHub."
+    />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="alternate" hreflang="es" href="https://anas-bb.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://anas-bb.github.io/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://anas-bb.github.io/" />
+    <link rel="canonical" href="https://anas-bb.github.io/en/" />
+    <meta name="author" content="Anas Baazzy Benbya" />
+    <meta name="google-site-verification" content="DftKyP_Dz39L5vBcyxXniAR7M3WeZieNGcBWDyvQCBM" />
+    <meta property="og:title" content="Anas Baazzy Benbya · Junior developer" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://anas-bb.github.io/en/" />
+    <meta property="og:description" content="I’m Anas Baazzy Benbya, a web development student in Reus. Try my Python and Java projects and explore the source code on GitHub." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://anas-bb.github.io/en/",
+        "name": "Anas Baazzy Benbya · Portfolio",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://anas-bb.github.io/#person",
+          "name": "Anas Baazzy Benbya",
+          "url": "https://anas-bb.github.io/en/",
+          "sameAs": [
+            "https://www.linkedin.com/in/anasbb",
+            "https://github.com/anas-bb"
+          ]
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../portfolio.css" />
+    <link rel="stylesheet" href="../demos.css" />
+    <script>
+      // Keep older shared links with ?lang= working.
+      const legacy = new URL(location.href);
+      const lang = legacy.searchParams.get("lang");
+      if (lang === "es" || lang === "en") {
+        legacy.pathname = lang === "en" ? "/en/" : "/";
+        legacy.searchParams.delete("lang");
+        location.replace(legacy.href);
+      }
+    </script>
+    <script defer src="../demos.js"></script>
+  </head>
+  <body id="inicio">
+    <header class="wrap">
+      <a class="brand" href="#inicio">anas<span>.</span>bb</a>
+      <nav>
+        <a href="#proyectos"
+          ><span>Projects</span></a
+        >
+        <a href="#sobre-mi"
+          ><span>About</span></a
+        >
+        <a href="#contacto"
+          ><span>Contact</span></a
+        >
+      </nav>
+      <div class="langs" role="group" aria-label="Language">
+        <a href="/" lang="es" hreflang="es">ES</a> /
+        <a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <div class="label">
+            <span>Reus, Catalonia, Spain</span>
+          </div>
+          <h1>Anas Baazzy <br /><em>Benbya</em></h1>
+          <p>
+            I study web development and code in Python and Java. I also draw and
+            do graphic design.
+          </p>
+          <div class="links">
+            <a class="primary" href="#proyectos"
+              ><span>View projects</span> ↓</a
+            >
+            <a href="../CVs/CV_Anas_Baazzy_EN.pdf?v=228c714f" download
+              >Download CV ↓</a
+            >
+          </div>
+        </div>
+        <div class="wave" aria-hidden="true"></div>
+      </section>
+
+      <section id="proyectos">
+        <h2>
+          <span>Projects</span>
+        </h2>
+
+        <article>
+          <div>
+            <h3>StudyBridge</h3>
+            <div class="tags">
+              Python · Streamlit · SQLite · pandas · pytest
+            </div>
+          </div>
+          <p>
+            Which subject takes up most of my time? I built StudyBridge to log
+            sessions, compare hours and export the data to CSV. I kept
+            validation separate from the interface and wrote 10 tests with
+            pytest.
+          </p>
+          <div class="links">
+            <a class="demo-link" href="https://studybridge-anas.streamlit.app/?lang=en">Try demo</a>
+            <a href="https://github.com/anas-bb/studybridge-tracker"
+              ><span>View code</span></a
+            >
+          </div>
+        </article>
+
+        <article>
+          <div>
+            <h3>Flashcards CLI</h3>
+            <div class="tags">Python · JSON</div>
+          </div>
+          <p>
+            If I get a card wrong, I see it again tomorrow. This command-line
+            tool schedules reviews based on each card’s score and saves progress
+            in JSON.
+          </p>
+          <div class="links">
+            <a class="demo-link" href="#flashcards"><span>Review cards</span></a>
+            <a href="https://github.com/anas-bb/flashcards-cli"
+              ><span>View code</span></a
+            >
+          </div>
+        </article>
+
+        <article>
+          <div>
+            <h3>
+              <span>Unusual Chemical Elements</span>
+            </h3>
+            <div class="tags">HTML · CSS · JavaScript</div>
+          </div>
+          <p>
+            For my secondary school research project, I designed a site where
+            you can explore 12 lesser-known elements, filter them by category
+            and read about each one.
+          </p>
+          <div class="links">
+            <a class="demo-link" href="https://anas-bb.github.io/Anas-TDR-24-26">Demo</a>
+            <a href="https://github.com/anas-bb/Anas-TDR-24-26"
+              ><span>Code</span></a
+            >
+          </div>
+        </article>
+
+        <article>
+          <div>
+            <h3>Acepta el Reto</h3>
+            <div class="tags">Java</div>
+          </div>
+          <p>
+            I keep my Java solutions to Acepta el Reto problems here. I use the
+            online judge to check how each program handles different test cases.
+          </p>
+          <div class="links">
+            <a class="demo-link" href="#acepta-el-reto"><span>Try the 3-for-2</span></a>
+            <a href="https://github.com/anas-bb/aceptaelreto-java"
+              ><span>View code</span></a
+            >
+          </div>
+        </article>
+      </section>
+
+      <section class="bio" id="sobre-mi">
+        <h2>
+          <span>About me</span>
+        </h2>
+        <div>
+          <p>
+            I’m studying Web Application Development at Institut Baix Camp. Two
+            of my first projects help me study. One tells me how much time I’ve
+            spent on each subject and the other reminds me what to review.
+          </p>
+          <p>
+            When I’m not coding, I like drawing, reading, editing videos and
+            learning new skills.
+          </p>
+        </div>
+      </section>
+
+      <div class="details">
+        <section id="habilidades">
+          <h2>
+            <span>Skills</span>
+          </h2>
+          <dl>
+            <div>
+              <dt>Python</dt>
+              <dd>Streamlit, pandas, pytest, APIs, JSON</dd>
+            </div>
+            <div>
+              <dt>Java</dt>
+              <dd>Algorithms and programming challenges</dd>
+            </div>
+            <div>
+              <dt>
+                <span>Other languages</span>
+              </dt>
+              <dd>C#, Bash</dd>
+            </div>
+            <div>
+              <dt>Web</dt>
+              <dd>HTML, CSS, JavaScript, PHP</dd>
+            </div>
+            <div>
+              <dt>
+                <span>Databases</span>
+              </dt>
+              <dd>SQL, SQLite, MySQL, MariaDB</dd>
+            </div>
+            <div>
+              <dt>
+                <span>Tools</span>
+              </dt>
+              <dd>Git, GitHub, VS Code, Eclipse, LibreOffice</dd>
+            </div>
+            <div>
+              <dt>
+                <span>Systems</span>
+              </dt>
+              <dd>
+                Linux (Fedora, Ubuntu, CachyOS, antiX), Windows,
+                <span>dual boot and an antiX server</span>
+              </dd>
+            </div>
+            <div>
+              <dt>
+                <span>Design &amp; video</span>
+              </dt>
+              <dd>
+                Krita, Adobe Photoshop, Adobe Illustrator, Canva, DaVinci
+                Resolve
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="formacion">
+          <h2>
+            <span>Education</span>
+          </h2>
+          <div class="education">
+            <div>
+              <p>2026 – 2028</p>
+              <div>
+                <p>
+                  Higher Vocational Training: Web Application Development (DAW)
+                </p>
+                <p>Institut Baix Camp, Reus</p>
+              </div>
+            </div>
+            <div>
+              <p>09/2026</p>
+              <div>
+                <p>Python Developer Certification</p>
+                <p>
+                  freeCodeCamp · <span>about 300 hours</span> ·
+                  <a
+                    href="https://www.freecodecamp.org/certification/anasbb/python-v9"
+                    ><span>View credential</span></a
+                  >
+                </p>
+              </div>
+            </div>
+            <div>
+              <p>2024 – 2026</p>
+              <div>
+                <p>Upper secondary education (Batxillerat)</p>
+                <p>Institut Roseta Mauri</p>
+              </div>
+            </div>
+            <div>
+              <p>Languages</p>
+              <p>
+                Catalan, Spanish and Moroccan Arabic / Darija (native) · English
+                B1 (CEFR), certified by the Official School of Languages
+              </p>
+            </div>
+            <div>
+              <p>Volunteering</p>
+              <p>
+                Collecting food donated by supermarket shoppers · Banc dels
+                Aliments Comarques de Tarragona
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section id="contacto">
+        <h2>
+          <span>Let’s talk</span>
+        </h2>
+        <p>
+          Hiring a junior developer? I’d love to know what my first week on your
+          team would look like. And if you’ve tried StudyBridge, what would you
+          change to make it work for you?
+        </p>
+        <a class="email" href="mailto:anas.baazzy@proton.me">
+          anas.baazzy@proton.me ↗
+        </a>
+        <p class="availability">
+          <span
+            >Based in Spain · Open to remote work · Weekdays until 3 pm Madrid
+            time</span
+          >
+        </p>
+        <div class="links">
+          <a rel="me" href="https://github.com/anas-bb">GitHub ↗</a>
+          <a rel="me" href="https://www.linkedin.com/in/anasbb">LinkedIn ↗</a>
+        </div>
+      </section>
+    </main>
+    <main id="demo" class="wrap" hidden>
+      <a href="#proyectos" class="back">← <span>All projects</span></a>
+      <div class="stage">
+        <div>
+          <p class="label" id="project-name"></p>
+          <h1 id="demo-heading" tabindex="-1"></h1>
+          <p id="instructions"></p>
+        </div>
+
+        <div id="flash" hidden>
+          <div class="study-card">
+            <div class="label"><span id="category"></span><span id="progress"></span></div>
+            <div id="question"></div>
+            <div id="answer" aria-live="polite"></div>
+            <img src="../paisaje.svg" alt="" width="640" height="230" />
+          </div>
+          <div id="review" aria-live="polite"></div>
+          <div id="actions"></div>
+        </div>
+
+        <div id="shop" hidden>
+          <div class="books"></div>
+          <div class="receipt" aria-live="polite" aria-atomic="true">
+            <div><span>Subtotal</span><strong id="subtotal"></strong></div>
+            <div><span>You save</span><strong id="saving"></strong></div>
+            <div><span>You pay</span><strong id="total"></strong></div>
+          </div>
+          <button id="reset"><span>↺ Reset prices</span></button>
+        </div>
+      </div>
+      <div class="demo-foot">
+        <span id="adaptation"></span>
+        <a id="source"></a>
+      </div>
+    </main>
+  </body>
+</html>

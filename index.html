@@ -6,15 +6,20 @@
     <title>Anas Baazzy Benbya · Desarrollador junior</title>
     <meta
       name="description"
-      content="Portfolio de Anas Baazzy Benbya, estudiante de DAW en Reus. Python, Java, SQL y desarrollo web."
+      content="Soy Anas Baazzy Benbya, estudiante de Desarrollo de Aplicaciones Web en Reus. Prueba mis proyectos en Python y Java y consulta el código en GitHub."
     />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="alternate" hreflang="es" href="https://anas-bb.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://anas-bb.github.io/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://anas-bb.github.io/" />
     <link rel="canonical" href="https://anas-bb.github.io/" />
     <meta name="author" content="Anas Baazzy Benbya" />
     <meta name="google-site-verification" content="DftKyP_Dz39L5vBcyxXniAR7M3WeZieNGcBWDyvQCBM" />
     <meta property="og:title" content="Anas Baazzy Benbya · Desarrollador junior" />
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://anas-bb.github.io/" />
-    <meta property="og:description" content="Estudio desarrollo web en Reus. Aquí puedes probar mis proyectos y ver el código en GitHub." />
+    <meta property="og:description" content="Soy Anas Baazzy Benbya, estudiante de Desarrollo de Aplicaciones Web en Reus. Prueba mis proyectos en Python y Java y consulta el código en GitHub." />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,6 +46,16 @@
     />
     <link rel="stylesheet" href="portfolio.css" />
     <link rel="stylesheet" href="demos.css" />
+    <script>
+      // Keep older shared links with ?lang= working.
+      const legacy = new URL(location.href);
+      const lang = legacy.searchParams.get("lang");
+      if (lang === "es" || lang === "en") {
+        legacy.pathname = lang === "en" ? "/en/" : "/";
+        legacy.searchParams.delete("lang");
+        location.replace(legacy.href);
+      }
+    </script>
     <script defer src="demos.js"></script>
   </head>
   <body id="inicio">
@@ -48,18 +63,18 @@
       <a class="brand" href="#inicio">anas<span>.</span>bb</a>
       <nav>
         <a href="#proyectos"
-          ><span class="es">Proyectos</span><span class="en">Projects</span></a
+          ><span>Proyectos</span></a
         >
         <a href="#sobre-mi"
-          ><span class="es">Sobre mí</span><span class="en">About</span></a
+          ><span>Sobre mí</span></a
         >
         <a href="#contacto"
-          ><span class="es">Contacto</span><span class="en">Contact</span></a
+          ><span>Contacto</span></a
         >
       </nav>
-      <div class="langs" role="group" aria-label="Idioma / Language">
-        <button lang="es" aria-pressed="true">ES</button> /
-        <button lang="en" aria-pressed="false">EN</button>
+      <div class="langs" role="group" aria-label="Idioma">
+        <a href="/" lang="es" hreflang="es" aria-current="page">ES</a> /
+        <a href="/en/" lang="en" hreflang="en">EN</a>
       </div>
     </header>
 
@@ -67,28 +82,20 @@
       <section class="hero">
         <div>
           <div class="label">
-            <span class="es">Reus, Cataluña, España</span>
-            <span class="en">Reus, Catalonia, Spain</span>
+            <span>Reus, Cataluña, España</span>
           </div>
           <h1>Anas Baazzy <br /><em>Benbya</em></h1>
-          <p class="es">
+          <p>
             Estudio desarrollo web y programo en Python y Java. También dibujo y
             hago diseño gráfico.
           </p>
-          <p class="en">
-            I study web development and code in Python and Java. I also draw and
-            do graphic design.
-          </p>
           <div class="links">
             <a class="primary" href="#proyectos"
-              ><span class="es">Ver proyectos</span
-              ><span class="en">View projects</span> ↓</a
+              ><span>Ver proyectos</span
+              > ↓</a
             >
-            <a class="es" href="CVs/CV_Anas_Baazzy_ES.pdf?v=6a4e87e0" download
+            <a href="CVs/CV_Anas_Baazzy_ES.pdf?v=6a4e87e0" download
               >Descargar CV ↓</a
-            >
-            <a class="en" href="CVs/CV_Anas_Baazzy_EN.pdf?v=228c714f" download
-              >Download CV ↓</a
             >
           </div>
         </div>
@@ -97,7 +104,7 @@
 
       <section id="proyectos">
         <h2>
-          <span class="es">Proyectos</span><span class="en">Projects</span>
+          <span>Proyectos</span>
         </h2>
 
         <article>
@@ -107,23 +114,16 @@
               Python · Streamlit · SQLite · pandas · pytest
             </div>
           </div>
-          <p class="es">
+          <p>
             ¿A qué asignatura le dedico más tiempo? Con StudyBridge registro
             sesiones, comparo horas y exporto los datos a CSV. Separé la
             validación de la interfaz y escribí 10 pruebas con pytest.
           </p>
-          <p class="en">
-            Which subject takes up most of my time? I built StudyBridge to log
-            sessions, compare hours and export the data to CSV. I kept
-            validation separate from the interface and wrote 10 tests with
-            pytest.
-          </p>
           <div class="links">
-            <a class="es demo-link" href="https://studybridge-anas.streamlit.app/?lang=es">Probar demo</a>
-            <a class="en demo-link" href="https://studybridge-anas.streamlit.app/?lang=en">Try demo</a>
+            <a class="demo-link" href="https://studybridge-anas.streamlit.app/?lang=es">Probar demo</a>
             <a href="https://github.com/anas-bb/studybridge-tracker"
-              ><span class="es">Ver código</span
-              ><span class="en">View code</span></a
+              ><span>Ver código</span
+              ></a
             >
           </div>
         </article>
@@ -133,21 +133,16 @@
             <h3>Flashcards CLI</h3>
             <div class="tags">Python · JSON</div>
           </div>
-          <p class="es">
+          <p>
             Si fallo una tarjeta, mañana vuelve a salir. Esta herramienta de
             terminal decide cuándo toca repasar cada una según su puntuación y
             guarda el progreso en JSON.
           </p>
-          <p class="en">
-            If I get a card wrong, I see it again tomorrow. This command-line
-            tool schedules reviews based on each card’s score and saves progress
-            in JSON.
-          </p>
           <div class="links">
-            <a class="demo-link" href="#flashcards"><span class="es">Repasar tarjetas</span><span class="en">Review cards</span></a>
+            <a class="demo-link" href="#flashcards"><span>Repasar tarjetas</span></a>
             <a href="https://github.com/anas-bb/flashcards-cli"
-              ><span class="es">Ver código</span
-              ><span class="en">View code</span></a
+              ><span>Ver código</span
+              ></a
             >
           </div>
         </article>
@@ -155,25 +150,20 @@
         <article>
           <div>
             <h3>
-              <span class="es">Elementos químicos inusuales</span
-              ><span class="en">Unusual Chemical Elements</span>
+              <span>Elementos químicos inusuales</span
+              >
             </h3>
             <div class="tags">HTML · CSS · JavaScript</div>
           </div>
-          <p class="es">
+          <p>
             Para mi trabajo de investigación de Bachillerato diseñé una web
             donde explorar 12 elementos poco conocidos, filtrarlos por categoría
             y consultar sus fichas.
           </p>
-          <p class="en">
-            For my secondary school research project, I designed a site where
-            you can explore 12 lesser-known elements, filter them by category
-            and read about each one.
-          </p>
           <div class="links">
             <a class="demo-link" href="https://anas-bb.github.io/Anas-TDR-24-26">Demo</a>
             <a href="https://github.com/anas-bb/Anas-TDR-24-26"
-              ><span class="es">Código</span><span class="en">Code</span></a
+              ><span>Código</span></a
             >
           </div>
         </article>
@@ -183,20 +173,16 @@
             <h3>Acepta el Reto</h3>
             <div class="tags">Java</div>
           </div>
-          <p class="es">
+          <p>
             Aquí reúno mis soluciones en Java a los problemas de Acepta el Reto.
             Uso el juez en línea para comprobar cómo responde cada programa a
             distintos casos de prueba.
           </p>
-          <p class="en">
-            I keep my Java solutions to Acepta el Reto problems here. I use the
-            online judge to check how each program handles different test cases.
-          </p>
           <div class="links">
-            <a class="demo-link" href="#acepta-el-reto"><span class="es">Probar el 3×2</span><span class="en">Try the 3-for-2</span></a>
+            <a class="demo-link" href="#acepta-el-reto"><span>Probar el 3×2</span></a>
             <a href="https://github.com/anas-bb/aceptaelreto-java"
-              ><span class="es">Ver código</span
-              ><span class="en">View code</span></a
+              ><span>Ver código</span
+              ></a
             >
           </div>
         </article>
@@ -204,27 +190,18 @@
 
       <section class="bio" id="sobre-mi">
         <h2>
-          <span class="es">Sobre mí</span><span class="en">About me</span>
+          <span>Sobre mí</span>
         </h2>
         <div>
-          <p class="es">
+          <p>
             Estudio Desarrollo de Aplicaciones Web en el Institut Baix Camp. Dos
             de mis primeros proyectos me ayudan a estudiar. Uno me dice cuánto
             tiempo he dedicado a cada asignatura y el otro me recuerda qué tengo
             que repasar.
           </p>
-          <p class="en">
-            I’m studying Web Application Development at Institut Baix Camp. Two
-            of my first projects help me study. One tells me how much time I’ve
-            spent on each subject and the other reminds me what to review.
-          </p>
-          <p class="es">
+          <p>
             Fuera del editor de código, me gusta dibujar, leer, editar vídeos y
             aprender habilidades nuevas.
-          </p>
-          <p class="en">
-            When I’m not coding, I like drawing, reading, editing videos and
-            learning new skills.
           </p>
         </div>
       </section>
@@ -232,7 +209,7 @@
       <div class="details">
         <section id="habilidades">
           <h2>
-            <span class="es">Habilidades</span><span class="en">Skills</span>
+            <span>Habilidades</span>
           </h2>
           <dl>
             <div>
@@ -241,13 +218,12 @@
             </div>
             <div>
               <dt>Java</dt>
-              <dd class="es">Algoritmos y problemas de programación</dd>
-              <dd class="en">Algorithms and programming challenges</dd>
+              <dd>Algoritmos y problemas de programación</dd>
             </div>
             <div>
               <dt>
-                <span class="es">Otros lenguajes</span
-                ><span class="en">Other languages</span>
+                <span>Otros lenguajes</span
+                >
               </dt>
               <dd>C#, Bash</dd>
             </div>
@@ -257,32 +233,31 @@
             </div>
             <div>
               <dt>
-                <span class="es">Bases de datos</span
-                ><span class="en">Databases</span>
+                <span>Bases de datos</span
+                >
               </dt>
               <dd>SQL, SQLite, MySQL, MariaDB</dd>
             </div>
             <div>
               <dt>
-                <span class="es">Herramientas</span
-                ><span class="en">Tools</span>
+                <span>Herramientas</span
+                >
               </dt>
               <dd>Git, GitHub, VS Code, Eclipse, LibreOffice</dd>
             </div>
             <div>
               <dt>
-                <span class="es">Sistemas</span><span class="en">Systems</span>
+                <span>Sistemas</span>
               </dt>
               <dd>
                 Linux (Fedora, Ubuntu, CachyOS, antiX), Windows,
-                <span class="es">arranque dual y servidor con antiX</span>
-                <span class="en">dual boot and an antiX server</span>
+                <span>arranque dual y servidor con antiX</span>
               </dd>
             </div>
             <div>
               <dt>
-                <span class="es">Diseño y vídeo</span
-                ><span class="en">Design &amp; video</span>
+                <span>Diseño y vídeo</span
+                >
               </dt>
               <dd>
                 Krita, Adobe Photoshop, Adobe Illustrator, Canva, DaVinci
@@ -294,31 +269,27 @@
 
         <section id="formacion">
           <h2>
-            <span class="es">Formación</span><span class="en">Education</span>
+            <span>Formación</span>
           </h2>
           <div class="education">
             <div>
               <p>2026 – 2028</p>
               <div>
-                <p class="es">CFGS Desarrollo de Aplicaciones Web (DAW)</p>
-                <p class="en">
-                  Higher Vocational Training: Web Application Development (DAW)
-                </p>
+                <p>CFGS Desarrollo de Aplicaciones Web (DAW)</p>
                 <p>Institut Baix Camp, Reus</p>
               </div>
             </div>
             <div>
               <p>09/2026</p>
               <div>
-                <p class="es">Certificación Python Developer</p>
-                <p class="en">Python Developer Certification</p>
+                <p>Certificación Python Developer</p>
                 <p>
-                  freeCodeCamp · <span class="es">unas 300 horas</span
-                  ><span class="en">about 300 hours</span> ·
+                  freeCodeCamp · <span>unas 300 horas</span
+                  > ·
                   <a
                     href="https://www.freecodecamp.org/certification/anasbb/python-v9"
-                    ><span class="es">Ver credencial</span
-                    ><span class="en">View credential</span></a
+                    ><span>Ver credencial</span
+                    ></a
                   >
                 </p>
               </div>
@@ -326,32 +297,21 @@
             <div>
               <p>2024 – 2026</p>
               <div>
-                <p class="es">Bachillerato</p>
-                <p class="en">Upper secondary education (Batxillerat)</p>
+                <p>Bachillerato</p>
                 <p>Institut Roseta Mauri</p>
               </div>
             </div>
             <div>
-              <p class="es">Idiomas</p>
-              <p class="en">Languages</p>
-              <p class="es">
+              <p>Idiomas</p>
+              <p>
                 Catalán, castellano y darija (nativos) · Inglés B1 certificado
                 por la EOI
               </p>
-              <p class="en">
-                Catalan, Spanish and Moroccan Arabic / Darija (native) · English
-                B1 (CEFR), certified by the Official School of Languages
-              </p>
             </div>
             <div>
-              <p class="es">Voluntariado</p>
-              <p class="en">Volunteering</p>
-              <p class="es">
+              <p>Voluntariado</p>
+              <p>
                 Recogida de alimentos donados en supermercados · Banc dels
-                Aliments Comarques de Tarragona
-              </p>
-              <p class="en">
-                Collecting food donated by supermarket shoppers · Banc dels
                 Aliments Comarques de Tarragona
               </p>
             </div>
@@ -361,29 +321,20 @@
 
       <section id="contacto">
         <h2>
-          <span class="es">¿Hablamos?</span><span class="en">Let’s talk</span>
+          <span>¿Hablamos?</span>
         </h2>
-        <p class="es">
+        <p>
           ¿Buscáis un desarrollador junior? Cuéntame qué haría en mi primera
           semana con vosotros. Y si has probado StudyBridge, ¿qué cambiarías
           para que te sirviera a ti?
-        </p>
-        <p class="en">
-          Hiring a junior developer? I’d love to know what my first week on your
-          team would look like. And if you’ve tried StudyBridge, what would you
-          change to make it work for you?
         </p>
         <a class="email" href="mailto:anas.baazzy@proton.me">
           anas.baazzy@proton.me ↗
         </a>
         <p class="availability">
-          <span class="es"
+          <span
             >Reus, España · Abierto al trabajo en remoto · De lunes a viernes
             hasta las 15 h (hora de Madrid)</span
-          >
-          <span class="en"
-            >Based in Spain · Open to remote work · Weekdays until 3 pm Madrid
-            time</span
           >
         </p>
         <div class="links">
@@ -393,7 +344,7 @@
       </section>
     </main>
     <main id="demo" class="wrap" hidden>
-      <a href="#proyectos" class="back">← <span class="es">Ver proyectos</span><span class="en">All projects</span></a>
+      <a href="#proyectos" class="back">← <span>Ver proyectos</span></a>
       <div class="stage">
         <div>
           <p class="label" id="project-name"></p>
@@ -415,11 +366,11 @@
         <div id="shop" hidden>
           <div class="books"></div>
           <div class="receipt" aria-live="polite" aria-atomic="true">
-            <div><span class="es">Sin oferta</span><span class="en">Subtotal</span><strong id="subtotal"></strong></div>
-            <div><span class="es">Ahorras</span><span class="en">You save</span><strong id="saving"></strong></div>
-            <div><span class="es">Pagas</span><span class="en">You pay</span><strong id="total"></strong></div>
+            <div><span>Sin oferta</span><strong id="subtotal"></strong></div>
+            <div><span>Ahorras</span><strong id="saving"></strong></div>
+            <div><span>Pagas</span><strong id="total"></strong></div>
           </div>
-          <button id="reset"><span class="es">↺ Restablecer precios</span><span class="en">↺ Reset prices</span></button>
+          <button id="reset"><span>↺ Restablecer precios</span></button>
         </div>
       </div>
       <div class="demo-foot">
@@ -427,53 +378,5 @@
         <a id="source"></a>
       </div>
     </main>
-
-    <script>
-      const languages = document.querySelectorAll(".langs button");
-
-      function setLanguage(lang) {
-        document.documentElement.lang = lang;
-        languages.forEach((button) =>
-          button.setAttribute("aria-pressed", button.lang === lang),
-        );
-        document.title =
-          "Anas Baazzy Benbya · " +
-          (lang === "es" ? "Desarrollador junior" : "Junior developer");
-        document.querySelector('meta[name="description"]').content =
-          lang === "es"
-            ? "Portfolio de Anas Baazzy Benbya, estudiante de DAW en Reus. Python, Java, SQL y desarrollo web."
-            : "Anas Baazzy Benbya, web development student in Reus. Python, Java and web projects.";
-      }
-
-      const params = new URLSearchParams(location.search);
-      const requested = params.get("lang");
-      const browserLanguage = navigator.language.split("-")[0];
-      let preferred = ["es", "ca"].includes(browserLanguage) ? "es" : "en";
-
-      try {
-        const saved = localStorage.getItem("lang");
-        if (saved === "es" || saved === "en") preferred = saved;
-      } catch {
-        // El idioma también funciona sin almacenamiento local.
-      }
-
-      setLanguage(
-        requested === "es" || requested === "en" ? requested : preferred,
-      );
-
-      for (const button of languages) {
-        button.onclick = () => {
-          setLanguage(button.lang);
-          const current = new URL(location.href);
-          current.searchParams.set("lang", button.lang);
-          history.replaceState(null, "", current);
-          try {
-            localStorage.setItem("lang", button.lang);
-          } catch {
-            // El enlace conserva la selección en modo privado.
-          }
-        };
-      }
-    </script>
   </body>
 </html>

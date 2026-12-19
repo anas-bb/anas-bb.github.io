@@ -1,3 +1,4 @@
+const portfolioTitle = document.title;
 const byId = id => document.getElementById(id);
 const demo = byId("demo");
 const portfolio = document.querySelector("main.wrap");
@@ -128,6 +129,9 @@ function renderDemo() {
 }
 
 function route() {
+  for (const link of document.querySelectorAll(".langs a")) {
+    link.hash = location.hash;
+  }
   const active = ["#flashcards", "#acepta-el-reto"].includes(location.hash);
   portfolio.hidden = active;
   demo.hidden = !active;
@@ -140,11 +144,10 @@ function route() {
     window.scrollTo(0, 0);
     byId("demo-heading").focus({preventScroll: true});
   } else {
-    setLanguage(document.documentElement.lang);
+    document.title = portfolioTitle;
     document.querySelector(":target")?.scrollIntoView();
   }
 }
 
 window.addEventListener("hashchange", route);
-document.querySelector(".langs").addEventListener("click", renderDemo);
 route();

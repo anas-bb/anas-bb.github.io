@@ -10,10 +10,6 @@
   box-sizing: border-box;
 }
 
-html[lang=es] .en, html[lang=en] .es {
-  display: none;
-}
-
 body {
   margin: 0;
   color: var(--ink);
@@ -82,7 +78,11 @@ button {
   padding: 12px 4px;
 }
 
-[aria-pressed=true] {
+.langs a {
+  padding: 12px 4px;
+}
+
+.langs [aria-current=page] {
   color: var(--red);
   font-weight: bold;
   text-decoration: underline;
