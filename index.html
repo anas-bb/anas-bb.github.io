@@ -8,6 +8,30 @@
       name="description"
       content="Portfolio de Anas Baazzy Benbya, estudiante de DAW en Reus. Python, Java, SQL y desarrollo web."
     />
+    <link rel="canonical" href="https://anas-bb.github.io/" />
+    <meta name="author" content="Anas Baazzy Benbya" />
+    <meta property="og:title" content="Anas Baazzy Benbya · Desarrollador junior" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://anas-bb.github.io/" />
+    <meta property="og:description" content="Estudio desarrollo web en Reus. Aquí puedes probar mis proyectos y ver el código en GitHub." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://anas-bb.github.io/",
+        "name": "Anas Baazzy Benbya · Portfolio",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://anas-bb.github.io/#person",
+          "name": "Anas Baazzy Benbya",
+          "url": "https://anas-bb.github.io/",
+          "sameAs": [
+            "https://www.linkedin.com/in/anasbb",
+            "https://github.com/anas-bb"
+          ]
+        }
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -45,7 +69,7 @@
             <span class="es">Reus, Cataluña, España</span>
             <span class="en">Reus, Catalonia, Spain</span>
           </div>
-          <h1>Anas Baazzy<br /><em>Benbya</em></h1>
+          <h1>Anas Baazzy <br /><em>Benbya</em></h1>
           <p class="es">
             Estudio desarrollo web y programo en Python y Java. También dibujo y
             hago diseño gráfico.
@@ -362,8 +386,8 @@
           >
         </p>
         <div class="links">
-          <a href="https://github.com/anas-bb">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/anasbb">LinkedIn ↗</a>
+          <a rel="me" href="https://github.com/anas-bb">GitHub ↗</a>
+          <a rel="me" href="https://www.linkedin.com/in/anasbb">LinkedIn ↗</a>
         </div>
       </section>
     </main>
@@ -416,7 +440,7 @@
           (lang === "es" ? "Desarrollador junior" : "Junior developer");
         document.querySelector('meta[name="description"]').content =
           lang === "es"
-            ? "Anas Baazzy Benbya, estudiante de DAW en Reus. Proyectos en Python, Java y desarrollo web."
+            ? "Portfolio de Anas Baazzy Benbya, estudiante de DAW en Reus. Python, Java, SQL y desarrollo web."
             : "Anas Baazzy Benbya, web development student in Reus. Python, Java and web projects.";
       }
 
