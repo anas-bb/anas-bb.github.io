@@ -214,7 +214,7 @@ article a::after {
   gap: 42px;
 }
 
-.bio p, #contacto p:not(.availability) {
+.bio p, #contacto p {
   font-size: 19px;
   max-width: 52ch;
   margin-bottom: 18px;
@@ -234,12 +234,6 @@ dl > div, .education > div {
 
 dt, .education > div > p:first-child {
   font-weight: 600;
-}
-
-.availability {
-  margin-top: 16px;
-  color: #665747;
-  font-size: 15px;
 }
 
 .email {
